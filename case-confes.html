@@ -1,0 +1,119 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bureau of Lost Things</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,600&family=Young+Serif&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}[hidden]{display:none!important}
+body{margin:0;height:100vh;height:100dvh;overflow:hidden;font:500 16px/1.55 Quicksand,"Segoe UI",sans-serif;color:#f6f0ff;text-align:center;background:radial-gradient(ellipse at 50% 110%,#7b4a8f,#2a2260 40%,#090a22 80%)}
+#bg i{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff;animation:tw 3s infinite alternate}@keyframes tw{to{opacity:.1}}
+main{position:relative;height:100%;max-width:440px;margin:auto;padding:16px;display:flex;flex-direction:column}
+#hud{letter-spacing:6px;color:#ffd76a;font-size:20px}
+section{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:12px;animation:in .6s}@keyframes in{from{opacity:0;transform:translateY(16px) scale(.97)}}
+h1,h2{font-family:"Young Serif",serif;color:#ffe3a1;margin:0;line-height:1.3;text-shadow:0 0 18px #ffb84d88}p{margin:0}
+.btn{font:700 16px Quicksand,"Segoe UI",sans-serif;border:0;border-radius:40px;padding:13px 28px;cursor:pointer;color:#33204a;background:linear-gradient(#ffeab0,#ffbd59);box-shadow:0 0 22px #ffc96688}
+.card{width:100%;min-height:96px;padding:14px;border:1px solid #ffe3a166;border-radius:18px;background:#ffffff14;display:grid;place-items:center}
+#sky{width:100%;max-height:52vh}#sky g{cursor:pointer}#sky circle.s{fill:#8d86c9}#sky .on circle.s{fill:#ffd76a;filter:drop-shadow(0 0 6px #ffd76a)}#sky .nx circle.s{fill:#fff;animation:tw .5s infinite alternate}#sky text{fill:#fff;font-size:12px}
+#jar{position:relative;width:100%;height:44vh;border:2px solid #ffffff44;border-radius:40px 40px 90px 90px;background:#ffffff0a}
+.fly{position:absolute;width:52px;height:52px;border:0;border-radius:50%;cursor:pointer;background:radial-gradient(#fffbd0 10%,#ffe36b99 30%,transparent 68%);transition:left 1.4s ease-in-out,top 1.4s ease-in-out}
+#grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;width:100%}
+.m{aspect-ratio:3/4;border:2px solid #ffe3a1;border-radius:12px;font-size:34px;color:#ffe3a1;background:linear-gradient(135deg,#4b3a8c,#24194f);padding:0;overflow:hidden;cursor:pointer;transition:transform .3s}.m.up{background:#fff6e0;color:#b0305c;transform:rotateY(360deg)}.m img{width:100%;height:100%;object-fit:cover}
+#seal{width:130px;height:130px;border-radius:50%;border:0;color:#ffe9ec;font-size:52px;cursor:pointer;touch-action:none;user-select:none;background:radial-gradient(circle at 35% 30%,#e96a80,#8e1c36)}
+#letter{background:#fbf1d9;color:#3d2b3f;border-radius:6px;padding:20px;text-align:left;max-height:64vh;overflow:auto}
+#wheel{width:min(68vw,270px);aspect-ratio:1;border-radius:50%;border:8px solid #ffe3a1;position:relative;transition:transform 4s cubic-bezier(.15,.8,.15,1);background:conic-gradient(#d6517d 0 60deg,#6c55c4 0 120deg,#e8964a 0 180deg,#d6517d 0 240deg,#6c55c4 0 300deg,#e8964a 0)}
+#wheel span{position:absolute;inset:0;padding-top:18px;font-weight:700;transform:rotate(var(--a))}
+.pop{position:fixed;font-size:24px;pointer-events:none;animation:pop 2.4s forwards}@keyframes pop{to{transform:translateY(-70vh) rotate(200deg);opacity:0}}
+body{color:#2b2440;background:repeating-linear-gradient(90deg,#0000 0 70px,#0002 70px 72px),linear-gradient(#5a3b2e,#2f1d1a)}#bg{display:none}
+main{padding-top:14px}#hud{color:#ffd76a}
+section{background:#e8cf9c;border-radius:4px 16px 6px 6px;margin-top:34px;padding:16px;position:relative;box-shadow:0 16px 30px #0009,inset 0 0 40px #a9793f66}
+section::before{content:"CASE #0214";position:absolute;top:-26px;left:0;height:26px;padding:3px 22px;background:#e8cf9c;border-radius:12px 12px 0 0;color:#8e1c36}
+h1,h2{color:#2b2440;text-shadow:none;font-size:1.5rem}
+.card{background:#fffaf0;border:0;border-radius:2px;box-shadow:3px 4px 0 #0003;transform:rotate(-1deg)}
+.btn{background:#a32a42;color:#fff;border-radius:6px;box-shadow:0 4px 0 #65172a}
+#sky{background:#1d2450;border:8px solid #fffaf0;border-radius:4px}
+#jar{border:6px solid #6b4730;border-radius:6px;background:repeating-linear-gradient(#0000 0 30%,#6b4730 30% 33%),#3b2a27}
+.fly{background:#fffaf0;font-size:28px;box-shadow:0 0 14px #ffd76a}
+.m{background:repeating-linear-gradient(45deg,#a32a42 0 8px,#8e1c36 8px 16px)}
+body{height:auto;min-height:100dvh;overflow:hidden auto}main{height:auto;min-height:100dvh}section{flex:1 0 auto}.m{aspect-ratio:auto;height:min(19vh,150px)}.card{min-height:60px}
+#letter{font:italic 600 21px/1.45 "Cormorant Garamond",Georgia,serif;padding:24px 22px}#letter p+p{margin-top:12px}
+#stamp{color:#a32a42;width:min(64vw,220px);transform:rotate(-10deg);animation:slam .5s cubic-bezier(.3,1.6,.5,1)}#stamp svg{display:block;width:100%;font-family:"Young Serif",serif}
+@keyframes slam{from{opacity:0;transform:scale(2.4) rotate(-30deg)}}
+#seal{width:min(100%,300px);height:auto;border-radius:0;background:none;padding:0;box-shadow:none;filter:drop-shadow(0 10px 12px #0006)}#seal svg{display:block;width:100%}#lock{width:100%}#lock #seal{margin:auto}
+#letter{max-height:none;overflow:visible;font-size:19px;line-height:1.35;padding:16px 18px}#letter p+p{margin-top:8px}
+.btn{font-size:14px;padding:9px 20px;box-shadow:0 3px 0 #65172a}main{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+#surat p{margin-top:8px}
+</style></head><body>
+<script>
+/* ===== EDIT DI SINI AJA =====
+   Ubah tulisan DI DALAM tanda kutip "...". Jangan hapus kutip atau komanya. */
+const THEIR = "(nama doi)";
+const YOURS = "@gaanggers";
+
+// 5 alasan (muncul pas dia nangkep barang bukti)
+const R = [
+  "The way you light up when you talk about the most random things.",
+  "You look out for people without making a big deal out of it.",
+  "Five minutes with you somehow turns into two hours.",
+  "You make bad days feel so much lighter, even without trying.",
+  "You’re completely, unapologetically yourself.",
+];
+
+// isi surat, satu baris = satu paragraf
+const SURAT = [
+  "Statement from the person who filed this report: it was me.",
+  "I don’t know exactly when it happened. There was no big movie moment, just a lot of little ones, until one day you were the first person I wanted to tell everything to.",
+  "I can’t promise I’ll always get it right. But I really, really like you, and I’m done pretending I don’t.",
+];
+
+// pertanyaan nembak & tulisan setelah dia nerima
+const TANYA = "Will you be mine?";
+const SELESAI = "You and me. Case closed. The heart stays with " + THEIR + ".";
+/* ===== SAMPAI SINI ===== */
+</script>
+<div id="bg"></div><main><div id="hud" aria-label="progress">☆☆☆</div>
+
+<section><h1>Bureau of Lost Things</h1><div class="card">Official summons for <b class="them"></b>. Someone’s heart has gone missing, and you’re our only suspect.</div><p>Solve three tasks to close the case.</p><button class="btn go">Open the case file</button></section>
+
+<section hidden><h2>Trace the missing item</h2><p>Tap the blinking pin, one after another.</p><svg id="sky" viewBox="0 0 300 280"></svg><div class="card" id="c1">What did you take?</div><button class="btn go" hidden>Next trial</button></section>
+
+<section hidden><h2>Seize the evidence</h2><p>Each item proves why I adore you.</p><div id="jar"></div><div class="card" id="c2" aria-live="polite">Tap an item before it moves.</div><button class="btn go" hidden>Next trial</button></section>
+
+<section hidden><h2>Declassify the report</h2><div id="lock"><p>Press and hold the wax seal. Don’t let go.</p><br><button id="seal" aria-label="hold to open the envelope"><svg viewBox="0 0 300 200" aria-hidden="true"><rect x="10" y="10" width="280" height="180" rx="6" fill="#fbf1d9" stroke="#8a6a45" stroke-width="2"/><path d="M10 190L120 100M290 190L180 100" stroke="#8a6a45" stroke-width="2" fill="none"/><path d="M10 12L150 122L290 12Z" fill="#f3e2bd" stroke="#8a6a45" stroke-width="2" stroke-linejoin="round"/><path d="M184.0 112.0 L185.1 114.5 L185.7 117.0 L185.7 119.6 L184.9 122.0 L183.5 124.2 L181.5 126.0 L179.4 127.6 L177.4 129.1 L175.6 130.6 L174.2 132.3 L173.0 134.2 L172.1 136.5 L171.0 138.9 L169.8 141.3 L168.1 143.3 L166.0 144.8 L163.6 145.6 L161.0 145.7 L158.3 145.3 L155.8 144.6 L153.4 144.0 L151.1 143.6 L148.9 143.6 L146.6 144.0 L144.2 144.6 L141.7 145.3 L139.0 145.7 L136.4 145.6 L134.0 144.8 L131.9 143.3 L130.2 141.3 L129.0 138.9 L127.9 136.5 L127.0 134.2 L125.8 132.3 L124.4 130.6 L122.6 129.1 L120.6 127.6 L118.5 126.0 L116.5 124.2 L115.1 122.0 L114.3 119.6 L114.3 117.0 L114.9 114.5 L116.0 112.0 L117.3 109.7 L118.4 107.6 L119.2 105.4 L119.5 103.3 L119.6 100.9 L119.4 98.4 L119.4 95.7 L119.7 93.1 L120.6 90.6 L122.1 88.6 L124.1 87.0 L126.6 86.0 L129.2 85.3 L131.7 84.9 L134.1 84.4 L136.2 83.7 L138.1 82.6 L139.9 81.1 L141.9 79.3 L143.9 77.7 L146.3 76.3 L148.7 75.6 L151.3 75.6 L153.7 76.3 L156.1 77.7 L158.1 79.3 L160.1 81.1 L161.9 82.6 L163.8 83.7 L165.9 84.4 L168.3 84.9 L170.8 85.3 L173.4 86.0 L175.9 87.0 L177.9 88.6 L179.4 90.6 L180.3 93.1 L180.6 95.7 L180.6 98.4 L180.4 100.9 L180.5 103.3 L180.8 105.4 L181.6 107.6 L182.7 109.7Z" fill="#8e1c36"/><circle cx="150" cy="112" r="24" fill="#a32a42" stroke="#6d1228" stroke-width="3"/><path d="M150 126C128 112 134 95 144 98Q149 99 150 105Q151 99 156 98C166 95 172 112 150 126Z" fill="#e8b4a0"/></svg></button></div><div id="letter" hidden><p>Dear <span class="them"></span>,</p><div id="surat"></div><p>Yours, <span class="me"></span></p></div><button class="btn go" hidden>One last thing</button></section>
+
+<section hidden><h2 id="q">Will you be mine?</h2><p id="sub">The Bureau needs a verdict. Spin the wheel.</p><div id="ptr">▼</div><div id="stamp" role="img" aria-label="Case closed" hidden><svg viewBox="0 0 240 240">
+<defs><path id="up" d="M36 120a84 84 0 0 1 168 0"/><path id="low" d="M27 120a93 93 0 0 0 186 0"/><filter id="ink"><feTurbulence baseFrequency=".8" numOctaves="2"/><feDisplacementMap in="SourceGraphic" scale="3"/></filter></defs>
+<g filter="url(#ink)" fill="currentColor"><g fill="none" stroke="currentColor"><circle cx="120" cy="120" r="112" stroke-width="6"/><circle cx="120" cy="120" r="103" stroke-width="1.5"/><circle cx="120" cy="120" r="75" stroke-width="2" stroke-dasharray="2 5"/></g>
+<text font-size="14" letter-spacing="2" text-anchor="middle"><textPath href="#up" startOffset="50%">BUREAU OF LOST THINGS</textPath></text>
+<text font-size="14" letter-spacing="3" text-anchor="middle"><textPath href="#low" startOffset="50%">★ HEART FOUND ★</textPath></text>
+<path d="M120 103C92 84 96 55 111 59Q119 61 120 72Q121 61 129 59C144 55 148 84 120 103Z"/>
+<rect x="8" y="110" width="224" height="44" rx="4" fill="#e8cf9c" stroke="currentColor" stroke-width="4"/>
+<text x="120" y="142" font-size="27" text-anchor="middle" textLength="196" lengthAdjust="spacingAndGlyphs">CASE CLOSED</text></g></svg></div><div id="wheel"></div><button class="btn" id="spin">Spin</button></section>
+</main>
+<script>
+const $=q=>document.querySelector(q),$$=q=>document.querySelectorAll(q),el=(t,p)=>p.appendChild(document.createElement(t));
+$$(".them").forEach(e=>e.textContent=THEIR);$$(".me").forEach(e=>e.textContent=YOURS);
+for(let i=0;i<60;i++){const s=el("i",$("#bg"));s.style.cssText=`left:${Math.random()*100}vw;top:${Math.random()*100}vh;animation-delay:${Math.random()*3}s`}
+const S=$$("section");let n=0;
+$$(".go").forEach(b=>b.onclick=()=>{S[n].hidden=true;S[++n].hidden=false;const w=Math.max(0,Math.min(3,n-1));$("#hud").textContent="★".repeat(w)+"☆".repeat(3-w);if(n==2)move()});
+const done=i=>{S[i].querySelector(".go").hidden=false;$("#hud").textContent="★".repeat(i)+"☆".repeat(3-i)};
+
+// 1. constellation
+const P=[[150,85],[195,40],[255,55],[270,120],[220,185],[150,250],[80,185],[30,120],[45,55],[105,40]];
+const svg=$("#sky"),NS="http://www.w3.org/2000/svg";let k=0;
+const add=(t,a,p=svg)=>{const e=document.createElementNS(NS,t);for(const x in a)e.setAttribute(x,a[x]);return p.appendChild(e)};
+const line=(a,b)=>svg.prepend(add("line",{x1:a[0],y1:a[1],x2:b[0],y2:b[1],stroke:"#ffd76a","stroke-width":2}));
+const G=P.map(([x,y],i)=>{const g=add("g",{});add("circle",{cx:x,cy:y,r:20,fill:"transparent"},g);add("circle",{cx:x,cy:y,r:7,class:"s"},g);g.onclick=()=>{if(i!=k)return;g.setAttribute("class","on");if(k)line(P[k-1],P[k]);k++;if(k<P.length)G[k].setAttribute("class","nx");else{line(P[9],P[0]);$("#c1").textContent="The missing item is my heart. Last seen with you.";done(1)}};return g});
+G[0].setAttribute("class","nx");
+// 2. fireflies
+let got=0,F_i=0;const F=R.map(()=>{const f=el("button",$("#jar"));f.className="fly";const it=["📼","☂️","🕰️","💡","🪞"][F_i++];f.textContent=it;f.setAttribute("aria-label","evidence "+it);f.onclick=()=>{$("#c2").textContent=`${got+1}/5 · ${R[got]}`;f.remove();if(++got==5){done(2)}};return f});
+function move(){F.forEach(f=>{f.style.left=Math.random()*82+"%";f.style.top=Math.random()*82+"%"});if(got<5&&n==2)setTimeout(move,1500)}
+// 4. seal
+let t;const seal=$("#seal"),stop=()=>{clearTimeout(t);seal.style.transition=".3s";seal.style.transform="none"};
+const hold=()=>{clearTimeout(t);seal.style.transition="transform 2s linear";seal.style.transform="scale(1.12) rotate(-4deg)";t=setTimeout(()=>{$("#lock").hidden=true;$("#letter").hidden=false;done(3)},2000)};
+seal.onpointerdown=hold;seal.onpointerup=seal.onpointerleave=seal.onpointercancel=stop;seal.oncontextmenu=e=>e.preventDefault();
+seal.onkeydown=e=>{if((e.key=="Enter"||e.key==" ")&&!e.repeat)hold()};seal.onkeyup=stop;
+// 5. wheel: every slice is a yes
+["Yes","YES","Duh, yes","Yes!!","100% yes","Obviously"].forEach((x,i)=>{const s=el("span",$("#wheel"));s.textContent=x;s.style.setProperty("--a",i*60+30+"deg")});
+let spun=false;const spin=$("#spin");
+spin.onclick=()=>{if(spun){$("#q").textContent="It’s official!";$("#sub").textContent=SELESAI;spin.hidden=true;$("#wheel").hidden=$("#ptr").hidden=true;$("#stamp").hidden=false;return}
+spin.disabled=true;$("#wheel").style.transform=`rotate(${1800+Math.random()*360}deg)`;
+setTimeout(()=>{spun=true;spin.disabled=false;spin.textContent="Accept the verdict";$("#sub").textContent="The verdict is yes. No appeals."},4100)};
+$("#q").textContent=TANYA;SURAT.forEach(t=>{const p=el("p",$("#surat"));p.textContent=t});
+</script></body></html>
